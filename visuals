@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tipu Visuals — Edits</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Boosting your content with high quality edits.</h1>
+    <p>Attention is everything in today’s digital world, that’s why I create the best Videos for you to stand out</p>
+    <a href="https://calendly.com" class="btn">Book a call</a>
+  </header>
+
+  <section id="clients">
+    <h2>Worked with the best</h2>
+    <ul class="client-list">
+      <li><a href="#">Ruri Ohama — 1.41M Subscribers, 300k Views</a></li>
+      <li><a href="#">Alex Costa — 4.1M Subscribers, 1M Views</a></li>
+      <li><a href="#">Camilo Castañeda — 147K Subscribers, 900k Views</a></li>
+      <li><a href="#">Kevin Pak — 31.3K Subscribers, 10k Views</a></li>
+      <li><a href="#">Eddie Cumberbatch — 175K Followers, 158k Views</a></li>
+    </ul>
+  </section>
+
+  <section id="testimonials">
+    <h2>A word from previous Clients</h2>
+    <div class="testimonial">
+      <img src="path/to/image.jpg" alt="Client photo">
+      <blockquote>"You are a legend man, definitely the best editor I've worked with for this kinda stuff"</blockquote>
+      <p>— Ayman Arab, Agency Owner</p>
+    </div>
+  </section>
+
+  <section id="benefits">
+    <h2>Here is why I'm the best fit for your growth</h2>
+    <div class="benefit">
+      <h3>Fast editing</h3>
+      <p>Deliver results in 24 hours or less of getting the footage</p>
+    </div>
+    <div class="benefit">
+      <h3>Editing all formats</h3>
+      <p>Whether it’s a short, reel, podcast or YouTube video, I got your back</p>
+    </div>
+    <div class="benefit">
+      <h3>Unlimited revisions</h3>
+      <p>I edit, revise and revise until you are 100% satisfied</p>
+    </div>
+  </section>
+
+  <section id="toolstack">
+    <h2>Our Toolstack</h2>
+    <ul class="tools">
+      <li>Premiere Pro</li>
+      <li>Slack</li>
+      <li>Frame.io</li>
+      <li>Notion</li>
+      <li>After Effects</li>
+    </ul>
+  </section>
+
+  <footer>
+    <h2>Let’s create something amazing together</h2>
+    <p>Whether you’re looking for a brand video, a promotional film, or a full‑scale production, I'm here to help bring your vision to life</p>
+    <a href="https://calendly.com" class="btn">Book a call</a>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
